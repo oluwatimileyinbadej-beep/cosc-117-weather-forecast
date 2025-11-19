@@ -1,4 +1,4 @@
-CITY = "Chengdu"
+CITY = "Lagos"
 
 WEATHER_EMOJI = {
     # Clear/Sunny
